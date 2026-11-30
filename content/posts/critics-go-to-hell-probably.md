@@ -9,7 +9,7 @@ tags: writing
 
 in 2015 i started a website called the white pube with my art sister Zarina Muhammad. we began posting texts every sunday about art, mostly reviews, sometimes essays, and then sometimes not even about art. theme parks, video games, restaurants, books. In February, Penguin imprint Particular are publishing a collection of that sunday writing alongside a conversation between me and Zarina about whether we think we are going to hell for being critics (probably)
 
-{{< figure src="/1200x627pxCritics_V6.jpg" title="august 2026 w pentax 17" >}}
+{{< figure src="/1200x627pxCritics_V6.jpg" title="critics go to hell probably cover designed by tom etherington" >}}
 
 feeling good! As I hunker down to finish book three, a fiction book I'm doing solo, it feels like this _has_ to come first. this decade of writing where I went from baby art student to relentless imp. haha. i love being a critic 
 
