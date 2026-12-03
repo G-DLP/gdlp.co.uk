@@ -9,7 +9,7 @@ tags: art
 
 tomorrow I'm flying to Cork because I have an exhibition to set up at Sirius Arts Centre in Cobh. It's opening with a launch event 2-4pm Dec 12th and the show will be on until spring. [Here's a link](https://www.siriusartscentre.ie/exhibitions) to Sirius' website for visitor info aaand i'll leave some press release bits below
 
-{{< figure src="/221.jpg" title="a still from 'comer harto'" >}}
+{{< figure src="/221.jpg" title="still from 'comer harto'; additional camera from Ivi Marifilu" >}}
 
 ## COMER HARTO
 
@@ -21,9 +21,23 @@ The film takes an open, associative approach to storytelling, blending autoficti
 
 Translating the letters, alongside newspaper clippings, became an emotional and meaningful act of understanding, even if fragmentarily, who her grandfather was, and through that, realising aspects of her family’s narrative that she was previously unfamiliar with, yet which contributed to her identity. Parallels are gradually revealed between Alejo and Gabrielle’s material conditions, their experience of disability, their loss of family, and the precariousness of self-employment during times of political and social upheaval. 
 
-{{< figure src="/222.jpg" title="a still from 'comer harto'" >}}
+## Launch 
 
-(If you would like to watch Comer Harto, I will swing you a YouTube link if you're nice)
+SIRIUS, Saturday, 12 December 2-4pm. Free; no booking required
 
-(Hay otra versión con subtítulos en español chileno, gracias a Lucas Perez, así que el video en YouTube tiene esa opción también)
+Gabrielle de la Puente and Miguel Amado discuss the exhibition’s central themes and works, as well as the personal and aesthetic considerations that inform her practice.
+
+{{< figure src="/222.jpg" title="still from 'comer harto'" >}}
+
+## Wanna see the film??
+
+If you would like to watch Comer Harto, I will swing you a link if you're nice. Send me an email! I am just joking about being nice. I will probably send anyone the link unless we are related and then in that case, I think you have to make the trip to County Cork to see it. 
+
+Hay otra versión con subtítulos en español chileno, gracias a Lucas Perez, así que el video en YouTube tiene esa opción también
+
+**I could only do this work because I got a Project Grant from Arts Council England this year, with match funding from Sirius Arts Centre. If you want to find out more about funding, see Arts Council's website [here](https://www.artscouncil.org.uk/ProjectGrants)**
+
+*
+
+{{< figure src="/lottery_Logo_Black RGB.png" title="the arts council england logo" >}}
 
