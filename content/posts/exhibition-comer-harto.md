@@ -7,7 +7,7 @@ draft: false
 tags: art
 ---
 
-tomorrow I'm flying to Cork because I have an exhibition to set up at Sirius Arts Centre in Cobh. It's opening with a launch event 2-4pm Dec 12th and the show will be on until spring. [Here's a link](https://www.siriusartscentre.ie/exhibitions) to Sirius' website for visitor info aaand i'll leave some press release bits below
+tomorrow I'm flying to Cork because I have an exhibition to set up at Sirius Arts Centre in Cobh. It's opening with a launch event 2-4pm Dec 12th and the show will be on until Feb 27th. [Here's a link](https://www.siriusartscentre.ie/exhibitions/gabrielle-de-la-puente-comer-harto) to Sirius' website for visitor info aaand i'll leave some press release bits below
 
 {{< figure src="/221.jpg" title="still from 'comer harto'; additional camera from Ivi Marifilu" >}}
 
